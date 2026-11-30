@@ -1,18 +1,9 @@
 {
-  "updated_at": "2026-11-29T11:17:25.046Z",
+  "updated_at": "2026-11-30T12:44:01.222Z",
   "count": 5,
   "proxies": [
     {
-      "country": "LU",
-      "server": "static.antenna-mzt.live",
-      "port": 443,
-      "secret": "ee5a42e3752e724f2fdae9c117e7f076fe73746f72652e737465616d706f77657265642e636f6d",
-      "link": "tg://proxy?server=static.antenna-mzt.live&port=443&secret=ee5a42e3752e724f2fdae9c117e7f076fe73746f72652e737465616d706f77657265642e636f6d",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "NL",
+      "country": "FI",
       "server": "connect.lero.one",
       "port": 443,
       "secret": "ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
@@ -21,11 +12,20 @@
       "status": "online"
     },
     {
-      "country": "NL",
+      "country": "GB",
       "server": "www.tgda.best",
       "port": 443,
       "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
       "link": "tg://proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "LU",
+      "server": "static.antenna-mzt.live",
+      "port": 443,
+      "secret": "ee5a42e3752e724f2fdae9c117e7f076fe73746f72652e737465616d706f77657265642e636f6d",
+      "link": "tg://proxy?server=static.antenna-mzt.live&port=443&secret=ee5a42e3752e724f2fdae9c117e7f076fe73746f72652e737465616d706f77657265642e636f6d",
       "source": "sponsor",
       "status": "online"
     },
