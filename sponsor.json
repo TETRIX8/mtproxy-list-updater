@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T11:14:25.604Z",
+  "updated_at": "2026-12-07T12:27:21.113Z",
   "count": 4,
   "proxies": [
     {
-      "country": "FR",
+      "country": "AT",
       "server": "yostavpn.casacam.net",
       "port": 443,
       "secret": "eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574",
@@ -12,20 +12,20 @@
       "status": "online"
     },
     {
-      "country": "GB",
-      "server": "www.tgda.best",
+      "country": "DE",
+      "server": "connect.lero.one",
       "port": 443,
-      "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
-      "link": "tg://proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
+      "secret": "ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
+      "link": "tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
       "source": "sponsor",
       "status": "online"
     },
     {
       "country": "NL",
-      "server": "rabotaetwork.lol",
+      "server": "www.tgda.best",
       "port": 443,
-      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
+      "link": "tg://proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
       "source": "sponsor",
       "status": "online"
     },
