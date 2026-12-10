@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T15:47:42.632Z",
-  "count": 6,
+  "updated_at": "2026-12-10T17:32:23.206Z",
+  "count": 14,
   "proxies": [
     {
-      "country": "GB",
-      "server": "rabotaetwork.lol",
-      "port": 443,
-      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "country": "LU",
+      "server": "kvas.kemerovo.online",
+      "port": 8443,
+      "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
+      "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
       "source": "sponsor",
       "status": "online"
     },
@@ -22,10 +22,46 @@
     },
     {
       "country": "NL",
+      "server": "valenki.kemerovo.online",
+      "port": 443,
+      "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+      "link": "tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "NL",
       "server": "www.tgda.best",
       "port": 443,
       "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
       "link": "tg://proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "RO",
+      "server": "rabotaetwork.lol",
+      "port": 443,
+      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "US",
+      "server": "breezeamber.ashwren.xyz",
+      "port": 8443,
+      "secret": "eea2b3d068ad1617cf0fd72759973e89db627265657a65616d6265722e6173687772656e2e78797a",
+      "link": "tg://proxy?server=breezeamber.ashwren.xyz&port=8443&secret=eea2b3d068ad1617cf0fd72759973e89db627265657a65616d6265722e6173687772656e2e78797a",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "US",
+      "server": "cinder.valleyivy.sbs",
+      "port": 443,
+      "secret": "eeb682303bbbaf9f694c76300ce2b0f0b963696e6465722e76616c6c65796976792e736273",
+      "link": "tg://proxy?server=cinder.valleyivy.sbs&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b963696e6465722e76616c6c65796976792e736273",
       "source": "sponsor",
       "status": "online"
     },
@@ -49,10 +85,46 @@
     },
     {
       "country": "US",
+      "server": "gemlotus.sorrelbay.xyz",
+      "port": 443,
+      "secret": "ee22931a8c83b55754eed0022a8d430e1f67656d6c6f7475732e736f7272656c6261792e78797a",
+      "link": "tg://proxy?server=gemlotus.sorrelbay.xyz&port=443&secret=ee22931a8c83b55754eed0022a8d430e1f67656d6c6f7475732e736f7272656c6261792e78797a",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "US",
+      "server": "grovehollow.velvetwindow.cc",
+      "port": 443,
+      "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a167726f7665686f6c6c6f772e76656c76657477696e646f772e6363",
+      "link": "tg://proxy?server=grovehollow.velvetwindow.cc&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a167726f7665686f6c6c6f772e76656c76657477696e646f772e6363",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "US",
       "server": "haze.silkgalaxy.click",
       "port": 8443,
       "secret": "ee0c42ec2b7f563cfb0ead8bc978d1f85768617a652e73696c6b67616c6178792e636c69636b",
       "link": "tg://proxy?server=haze.silkgalaxy.click&port=8443&secret=ee0c42ec2b7f563cfb0ead8bc978d1f85768617a652e73696c6b67616c6178792e636c69636b",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "US",
+      "server": "lilypepper.kelpmoor.xyz",
+      "port": 443,
+      "secret": "eebb638cfbbc7a197ba27c2c92d3526cf86c696c797065707065722e6b656c706d6f6f722e78797a",
+      "link": "tg://proxy?server=lilypepper.kelpmoor.xyz&port=443&secret=eebb638cfbbc7a197ba27c2c92d3526cf86c696c797065707065722e6b656c706d6f6f722e78797a",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "US",
+      "server": "oak.jlpokcu-6e3-cmc.ink",
+      "port": 8443,
+      "secret": "ee153287e1a9edcc07a2448bc5734c6d4f6f616b2e6a6c706f6b63752d3665332d636d632e696e6b",
+      "link": "tg://proxy?server=oak.jlpokcu-6e3-cmc.ink&port=8443&secret=ee153287e1a9edcc07a2448bc5734c6d4f6f616b2e6a6c706f6b63752d3665332d636d632e696e6b",
       "source": "sponsor",
       "status": "online"
     }
