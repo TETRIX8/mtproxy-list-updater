@@ -1,7 +1,16 @@
 {
-  "updated_at": "2026-12-11T18:54:12.864Z",
+  "updated_at": "2026-12-12T17:35:14.468Z",
   "count": 14,
   "proxies": [
+    {
+      "country": "LU",
+      "server": "valenki.kemerovo.online",
+      "port": 443,
+      "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+      "link": "tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+      "source": "sponsor",
+      "status": "online"
+    },
     {
       "country": "NL",
       "server": "antenna-mzt.live",
@@ -21,20 +30,38 @@
       "status": "online"
     },
     {
-      "country": "PT",
-      "server": "kvas.kemerovo.online",
+      "country": "PL",
+      "server": "cinder.valleyivy.sbs",
+      "port": 443,
+      "secret": "eeb682303bbbaf9f694c76300ce2b0f0b963696e6465722e76616c6c65796976792e736273",
+      "link": "tg://proxy?server=cinder.valleyivy.sbs&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b963696e6465722e76616c6c65796976792e736273",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "PL",
+      "server": "fjord.heronglade.space",
+      "port": 443,
+      "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d666a6f72642e6865726f6e676c6164652e7370616365",
+      "link": "tg://proxy?server=fjord.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d666a6f72642e6865726f6e676c6164652e7370616365",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "PL",
+      "server": "haze.silkgalaxy.click",
       "port": 8443,
-      "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
-      "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
+      "secret": "ee0c42ec2b7f563cfb0ead8bc978d1f85768617a652e73696c6b67616c6178792e636c69636b",
+      "link": "tg://proxy?server=haze.silkgalaxy.click&port=8443&secret=ee0c42ec2b7f563cfb0ead8bc978d1f85768617a652e73696c6b67616c6178792e636c69636b",
       "source": "sponsor",
       "status": "online"
     },
     {
       "country": "PT",
-      "server": "valenki.kemerovo.online",
-      "port": 443,
-      "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
-      "link": "tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+      "server": "kvas.kemerovo.online",
+      "port": 8443,
+      "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
+      "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
       "source": "sponsor",
       "status": "online"
     },
@@ -58,28 +85,10 @@
     },
     {
       "country": "US",
-      "server": "cinder.valleyivy.sbs",
-      "port": 443,
-      "secret": "eeb682303bbbaf9f694c76300ce2b0f0b963696e6465722e76616c6c65796976792e736273",
-      "link": "tg://proxy?server=cinder.valleyivy.sbs&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b963696e6465722e76616c6c65796976792e736273",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "US",
       "server": "connect.lero.one",
       "port": 443,
       "secret": "ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
       "link": "tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "US",
-      "server": "fjord.heronglade.space",
-      "port": 443,
-      "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d666a6f72642e6865726f6e676c6164652e7370616365",
-      "link": "tg://proxy?server=fjord.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d666a6f72642e6865726f6e676c6164652e7370616365",
       "source": "sponsor",
       "status": "online"
     },
@@ -98,15 +107,6 @@
       "port": 443,
       "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a167726f7665686f6c6c6f772e76656c76657477696e646f772e6363",
       "link": "tg://proxy?server=grovehollow.velvetwindow.cc&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a167726f7665686f6c6c6f772e76656c76657477696e646f772e6363",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "US",
-      "server": "haze.silkgalaxy.click",
-      "port": 8443,
-      "secret": "ee0c42ec2b7f563cfb0ead8bc978d1f85768617a652e73696c6b67616c6178792e636c69636b",
-      "link": "tg://proxy?server=haze.silkgalaxy.click&port=8443&secret=ee0c42ec2b7f563cfb0ead8bc978d1f85768617a652e73696c6b67616c6178792e636c69636b",
       "source": "sponsor",
       "status": "online"
     },
