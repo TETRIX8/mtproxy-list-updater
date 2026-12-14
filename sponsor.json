@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T16:54:13.770Z",
-  "count": 14,
+  "updated_at": "2026-12-14T18:16:56.105Z",
+  "count": 13,
   "proxies": [
     {
       "country": "GB",
@@ -116,15 +116,6 @@
       "port": 8443,
       "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
       "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "US",
-      "server": "connect.lero.one",
-      "port": 443,
-      "secret": "ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
-      "link": "tg://proxy?server=connect.lero.one&port=443&secret=ee2f25099ee2913cd5796afa4482c0bca46d2e6265626f6f2e7275",
       "source": "sponsor",
       "status": "online"
     }
