@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T18:16:56.105Z",
-  "count": 13,
+  "updated_at": "2026-12-15T22:27:08.046Z",
+  "count": 11,
   "proxies": [
     {
       "country": "GB",
@@ -58,15 +58,6 @@
     },
     {
       "country": "PL",
-      "server": "fjord.heronglade.space",
-      "port": 443,
-      "secret": "eea4e91b0e8b6fd4dda0196cfbd4224f7d666a6f72642e6865726f6e676c6164652e7370616365",
-      "link": "tg://proxy?server=fjord.heronglade.space&port=443&secret=eea4e91b0e8b6fd4dda0196cfbd4224f7d666a6f72642e6865726f6e676c6164652e7370616365",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "PL",
       "server": "gemlotus.sorrelbay.xyz",
       "port": 443,
       "secret": "ee22931a8c83b55754eed0022a8d430e1f67656d6c6f7475732e736f7272656c6261792e78797a",
@@ -80,15 +71,6 @@
       "port": 443,
       "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a167726f7665686f6c6c6f772e76656c76657477696e646f772e6363",
       "link": "tg://proxy?server=grovehollow.velvetwindow.cc&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a167726f7665686f6c6c6f772e76656c76657477696e646f772e6363",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "PL",
-      "server": "haze.silkgalaxy.click",
-      "port": 8443,
-      "secret": "ee0c42ec2b7f563cfb0ead8bc978d1f85768617a652e73696c6b67616c6178792e636c69636b",
-      "link": "tg://proxy?server=haze.silkgalaxy.click&port=8443&secret=ee0c42ec2b7f563cfb0ead8bc978d1f85768617a652e73696c6b67616c6178792e636c69636b",
       "source": "sponsor",
       "status": "online"
     },
