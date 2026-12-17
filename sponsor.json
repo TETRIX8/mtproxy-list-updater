@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T13:51:57.011Z",
-  "count": 11,
+  "updated_at": "2026-12-17T09:05:54.697Z",
+  "count": 10,
   "proxies": [
     {
       "country": "GB",
@@ -53,15 +53,6 @@
       "port": 443,
       "secret": "eeb682303bbbaf9f694c76300ce2b0f0b963696e6465722e76616c6c65796976792e736273",
       "link": "tg://proxy?server=cinder.valleyivy.sbs&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b963696e6465722e76616c6c65796976792e736273",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "PL",
-      "server": "gemlotus.sorrelbay.xyz",
-      "port": 443,
-      "secret": "ee22931a8c83b55754eed0022a8d430e1f67656d6c6f7475732e736f7272656c6261792e78797a",
-      "link": "tg://proxy?server=gemlotus.sorrelbay.xyz&port=443&secret=ee22931a8c83b55754eed0022a8d430e1f67656d6c6f7475732e736f7272656c6261792e78797a",
       "source": "sponsor",
       "status": "online"
     },
