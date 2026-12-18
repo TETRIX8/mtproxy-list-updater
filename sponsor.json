@@ -1,16 +1,7 @@
 {
-  "updated_at": "2026-12-17T09:05:54.697Z",
+  "updated_at": "2026-12-18T09:01:25.932Z",
   "count": 10,
   "proxies": [
-    {
-      "country": "GB",
-      "server": "rabotaetwork.lol",
-      "port": 443,
-      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-      "source": "sponsor",
-      "status": "online"
-    },
     {
       "country": "LU",
       "server": "valenki.kemerovo.online",
@@ -89,6 +80,15 @@
       "port": 8443,
       "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
       "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "RO",
+      "server": "rabotaetwork.lol",
+      "port": 443,
+      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
       "source": "sponsor",
       "status": "online"
     }
