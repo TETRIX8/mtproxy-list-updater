@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T08:54:56.888Z",
-  "count": 12,
+  "updated_at": "2026-12-21T09:56:44.971Z",
+  "count": 11,
   "proxies": [
     {
       "country": "DE",
@@ -48,6 +48,15 @@
       "status": "online"
     },
     {
+      "country": "DE",
+      "server": "oak.jlpokcu-6e3-cmc.ink",
+      "port": 8443,
+      "secret": "ee153287e1a9edcc07a2448bc5734c6d4f6f616b2e6a6c706f6b63752d3665332d636d632e696e6b",
+      "link": "tg://proxy?server=oak.jlpokcu-6e3-cmc.ink&port=8443&secret=ee153287e1a9edcc07a2448bc5734c6d4f6f616b2e6a6c706f6b63752d3665332d636d632e696e6b",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
       "country": "LU",
       "server": "valenki.kemerovo.online",
       "port": 443,
@@ -58,10 +67,10 @@
     },
     {
       "country": "LV",
-      "server": "kvas.kemerovo.online",
-      "port": 8443,
-      "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
-      "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
+      "server": "4x4.subaru-volga.com",
+      "port": 443,
+      "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
+      "link": "tg://proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
       "source": "sponsor",
       "status": "online"
     },
@@ -76,37 +85,19 @@
     },
     {
       "country": "NL",
-      "server": "www.tgda.best",
+      "server": "rabotaetwork.lol",
       "port": 443,
-      "secret": "ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
-      "link": "tg://proxy?server=www.tgda.best&port=443&secret=ee03744a1a378ea98bbaa8d388b30332727777772e746764612e62657374",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "PL",
-      "server": "oak.jlpokcu-6e3-cmc.ink",
-      "port": 8443,
-      "secret": "ee153287e1a9edcc07a2448bc5734c6d4f6f616b2e6a6c706f6b63752d3665332d636d632e696e6b",
-      "link": "tg://proxy?server=oak.jlpokcu-6e3-cmc.ink&port=8443&secret=ee153287e1a9edcc07a2448bc5734c6d4f6f616b2e6a6c706f6b63752d3665332d636d632e696e6b",
+      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
       "source": "sponsor",
       "status": "online"
     },
     {
       "country": "PT",
-      "server": "4x4.subaru-volga.com",
-      "port": 443,
-      "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-      "link": "tg://proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "RO",
-      "server": "rabotaetwork.lol",
-      "port": 443,
-      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "server": "kvas.kemerovo.online",
+      "port": 8443,
+      "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
+      "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
       "source": "sponsor",
       "status": "online"
     }
