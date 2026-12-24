@@ -1,16 +1,7 @@
 {
-  "updated_at": "2026-12-23T09:25:19.310Z",
-  "count": 12,
+  "updated_at": "2026-12-24T09:41:54.724Z",
+  "count": 13,
   "proxies": [
-    {
-      "country": "AT",
-      "server": "yostavpn.casacam.net",
-      "port": 443,
-      "secret": "eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574",
-      "link": "tg://proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574",
-      "source": "sponsor",
-      "status": "online"
-    },
     {
       "country": "DE",
       "server": "breezeamber.ashwren.xyz",
@@ -67,10 +58,19 @@
     },
     {
       "country": "FR",
-      "server": "4x4.subaru-volga.com",
+      "server": "yostavpn.casacam.net",
       "port": 443,
-      "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-      "link": "tg://proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
+      "secret": "eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574",
+      "link": "tg://proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "GB",
+      "server": "kvas.kemerovo.online",
+      "port": 8443,
+      "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
+      "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
       "source": "sponsor",
       "status": "online"
     },
@@ -85,15 +85,15 @@
     },
     {
       "country": "LU",
-      "server": "kvas.kemerovo.online",
-      "port": 8443,
-      "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
-      "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
+      "server": "4x4.subaru-volga.com",
+      "port": 443,
+      "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
+      "link": "tg://proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
       "source": "sponsor",
       "status": "online"
     },
     {
-      "country": "LV",
+      "country": "LU",
       "server": "bogatyr.kemerovo.online",
       "port": 443,
       "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
@@ -107,6 +107,15 @@
       "port": 443,
       "secret": "eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665",
       "link": "tg://proxy?server=antenna-mzt.live&port=443&secret=eeb9164a6d41fac22b4c88cc4c47e93000616e74656e6e612d6d7a742e6c697665",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "RO",
+      "server": "rabotaetwork.lol",
+      "port": 443,
+      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
       "source": "sponsor",
       "status": "online"
     }
