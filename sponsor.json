@@ -1,25 +1,7 @@
 {
-  "updated_at": "2026-12-25T09:43:44.716Z",
-  "count": 13,
+  "updated_at": "2026-12-26T09:17:02.312Z",
+  "count": 18,
   "proxies": [
-    {
-      "country": "DE",
-      "server": "4x4.subaru-volga.com",
-      "port": 443,
-      "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-      "link": "tg://proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "DE",
-      "server": "bogatyr.kemerovo.online",
-      "port": 443,
-      "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
-      "link": "tg://proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
-      "source": "sponsor",
-      "status": "online"
-    },
     {
       "country": "DE",
       "server": "edge.turboass.live",
@@ -31,10 +13,28 @@
     },
     {
       "country": "DE",
+      "server": "kvas.kemerovo.online",
+      "port": 8443,
+      "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
+      "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "FR",
       "server": "yosta.roxa.org",
       "port": 443,
       "secret": "eef8b5786911b10213c7b4038630d89d8b796f7374612e726f78612e6f7267",
       "link": "tg://proxy?server=yosta.roxa.org&port=443&secret=eef8b5786911b10213c7b4038630d89d8b796f7374612e726f78612e6f7267",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "GB",
+      "server": "bogatyr.kemerovo.online",
+      "port": 443,
+      "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
+      "link": "tg://proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
       "source": "sponsor",
       "status": "online"
     },
@@ -48,20 +48,11 @@
       "status": "online"
     },
     {
-      "country": "NL",
-      "server": "kvas.kemerovo.online",
-      "port": 8443,
-      "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
-      "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "PL",
-      "server": "oak.jlpokcu-6e3-cmc.ink",
-      "port": 8443,
-      "secret": "ee153287e1a9edcc07a2448bc5734c6d4f6f616b2e6a6c706f6b63752d3665332d636d632e696e6b",
-      "link": "tg://proxy?server=oak.jlpokcu-6e3-cmc.ink&port=8443&secret=ee153287e1a9edcc07a2448bc5734c6d4f6f616b2e6a6c706f6b63752d3665332d636d632e696e6b",
+      "country": "PT",
+      "server": "4x4.subaru-volga.com",
+      "port": 443,
+      "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
+      "link": "tg://proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
       "source": "sponsor",
       "status": "online"
     },
@@ -94,10 +85,37 @@
     },
     {
       "country": "SG",
+      "server": "cedarbakes.com",
+      "port": 8443,
+      "secret": "eedc4ab2a1e46da3d4af8d5cfe5965b7216f616b2e74617276656e6c6f6769632e636f6d",
+      "link": "tg://proxy?server=cedarbakes.com&port=8443&secret=eedc4ab2a1e46da3d4af8d5cfe5965b7216f616b2e74617276656e6c6f6769632e636f6d",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "SG",
       "server": "cinder.valleyivy.sbs",
       "port": 443,
       "secret": "eeb682303bbbaf9f694c76300ce2b0f0b963696e6465722e76616c6c65796976792e736273",
       "link": "tg://proxy?server=cinder.valleyivy.sbs&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b963696e6465722e76616c6c65796976792e736273",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "SG",
+      "server": "clovermug.com",
+      "port": 8443,
+      "secret": "ee373d7b1c5e0553b19893208824cf4c1970696e652e636f7276656c6c616e652e636f6d",
+      "link": "tg://proxy?server=clovermug.com&port=8443&secret=ee373d7b1c5e0553b19893208824cf4c1970696e652e636f7276656c6c616e652e636f6d",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "SG",
+      "server": "crust.lanternloaf.com",
+      "port": 8443,
+      "secret": "ee972cb64dcda25bd4833de2bfa36a547e6865617468706174682e646f726e61766f6c742e636f6d",
+      "link": "tg://proxy?server=crust.lanternloaf.com&port=8443&secret=ee972cb64dcda25bd4833de2bfa36a547e6865617468706174682e646f726e61766f6c742e636f6d",
       "source": "sponsor",
       "status": "online"
     },
@@ -112,10 +130,37 @@
     },
     {
       "country": "SG",
+      "server": "hearth.brambleoven.com",
+      "port": 8443,
+      "secret": "ee07419c6de035eb76a6e74d8330a2526f70696e6572696467652e7061706572746561706f742e636f6d",
+      "link": "tg://proxy?server=hearth.brambleoven.com&port=8443&secret=ee07419c6de035eb76a6e74d8330a2526f70696e6572696467652e7061706572746561706f742e636f6d",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "SG",
       "server": "lilypepper.kelpmoor.xyz",
       "port": 443,
       "secret": "eebb638cfbbc7a197ba27c2c92d3526cf86c696c797065707065722e6b656c706d6f6f722e78797a",
       "link": "tg://proxy?server=lilypepper.kelpmoor.xyz&port=443&secret=eebb638cfbbc7a197ba27c2c92d3526cf86c696c797065707065722e6b656c706d6f6f722e78797a",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "SG",
+      "server": "oak.jlpokcu-6e3-cmc.ink",
+      "port": 8443,
+      "secret": "ee153287e1a9edcc07a2448bc5734c6d4f6f616b2e6a6c706f6b63752d3665332d636d632e696e6b",
+      "link": "tg://proxy?server=oak.jlpokcu-6e3-cmc.ink&port=8443&secret=ee153287e1a9edcc07a2448bc5734c6d4f6f616b2e6a6c706f6b63752d3665332d636d632e696e6b",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "SG",
+      "server": "orchardloaf.com",
+      "port": 8443,
+      "secret": "eeef6e48378a023fdc5e8527c1acbf49cc6d69737472696467652e76616c656e6361726f6173742e636f6d",
+      "link": "tg://proxy?server=orchardloaf.com&port=8443&secret=eeef6e48378a023fdc5e8527c1acbf49cc6d69737472696467652e76616c656e6361726f6173742e636f6d",
       "source": "sponsor",
       "status": "online"
     }
