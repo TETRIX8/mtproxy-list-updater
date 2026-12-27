@@ -1,4 +1,8 @@
-# MTProxy list updater
+# MTProxy List Updater
+
+Список MTProto-прокси обновляется по расписанию. Результат сохраняется в proxies.json.
+
+`#telegram` `#mtproto` `#json`
 
 Репозиторий автоматически получает актуальные MTProto-прокси со страницы [mtproxytg7.vercel.app](https://mtproxytg7.vercel.app/) и сохраняет их в `proxies.json`.
 
