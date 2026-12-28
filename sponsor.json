@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27T09:41:48.811Z",
+  "updated_at": "2026-12-28T10:41:06.526Z",
   "count": 17,
   "proxies": [
     {
-      "country": "GB",
+      "country": "DE",
       "server": "bogatyr.kemerovo.online",
       "port": 443,
       "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
@@ -12,16 +12,16 @@
       "status": "online"
     },
     {
-      "country": "GB",
-      "server": "rabotaetwork.lol",
+      "country": "FI",
+      "server": "YOSTA.roxa.org",
       "port": 443,
-      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "secret": "eef8b5786911b10213c7b4038630d89d8b796f7374612e726f78612e6f7267",
+      "link": "tg://proxy?server=YOSTA.roxa.org&port=443&secret=eef8b5786911b10213c7b4038630d89d8b796f7374612e726f78612e6f7267",
       "source": "sponsor",
       "status": "online"
     },
     {
-      "country": "LV",
+      "country": "GB",
       "server": "4x4.subaru-volga.com",
       "port": 443,
       "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
@@ -40,15 +40,6 @@
     },
     {
       "country": "NL",
-      "server": "yostavpn.casacam.net",
-      "port": 443,
-      "secret": "eedfee0528baf2cee78ccbb2bc884c9fe6796f73746176706e2e6361736163616d2e6e6574",
-      "link": "tg://proxy?server=yostavpn.casacam.net&port=443&secret=eedfee0528baf2cee78ccbb2bc884c9fe6796f73746176706e2e6361736163616d2e6e6574",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "PT",
       "server": "kvas.kemerovo.online",
       "port": 8443,
       "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
@@ -57,11 +48,20 @@
       "status": "online"
     },
     {
-      "country": "PT",
+      "country": "NL",
       "server": "valenki.kemerovo.online",
       "port": 443,
       "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
       "link": "tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "RO",
+      "server": "rabotaetwork.lol",
+      "port": 443,
+      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
       "source": "sponsor",
       "status": "online"
     },
