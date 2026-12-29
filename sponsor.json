@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28T10:41:06.526Z",
-  "count": 17,
+  "updated_at": "2026-12-29T10:17:54.173Z",
+  "count": 16,
   "proxies": [
     {
-      "country": "DE",
+      "country": "GB",
       "server": "bogatyr.kemerovo.online",
       "port": 443,
       "secret": "ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65",
@@ -12,16 +12,16 @@
       "status": "online"
     },
     {
-      "country": "FI",
-      "server": "YOSTA.roxa.org",
+      "country": "GB",
+      "server": "rabotaetwork.lol",
       "port": 443,
-      "secret": "eef8b5786911b10213c7b4038630d89d8b796f7374612e726f78612e6f7267",
-      "link": "tg://proxy?server=YOSTA.roxa.org&port=443&secret=eef8b5786911b10213c7b4038630d89d8b796f7374612e726f78612e6f7267",
+      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
+      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
       "source": "sponsor",
       "status": "online"
     },
     {
-      "country": "GB",
+      "country": "NL",
       "server": "4x4.subaru-volga.com",
       "port": 443,
       "secret": "ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c",
@@ -40,15 +40,6 @@
     },
     {
       "country": "NL",
-      "server": "kvas.kemerovo.online",
-      "port": 8443,
-      "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
-      "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "NL",
       "server": "valenki.kemerovo.online",
       "port": 443,
       "secret": "eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65",
@@ -57,16 +48,7 @@
       "status": "online"
     },
     {
-      "country": "RO",
-      "server": "rabotaetwork.lol",
-      "port": 443,
-      "secret": "ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-      "link": "tg://proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c",
-      "source": "sponsor",
-      "status": "online"
-    },
-    {
-      "country": "SG",
+      "country": "PL",
       "server": "breezeamber.ashwren.xyz",
       "port": 8443,
       "secret": "eea2b3d068ad1617cf0fd72759973e89db627265657a65616d6265722e6173687772656e2e78797a",
@@ -75,7 +57,7 @@
       "status": "online"
     },
     {
-      "country": "SG",
+      "country": "PL",
       "server": "cedarbakes.com",
       "port": 8443,
       "secret": "eedc4ab2a1e46da3d4af8d5cfe5965b7216f616b2e74617276656e6c6f6769632e636f6d",
@@ -84,7 +66,7 @@
       "status": "online"
     },
     {
-      "country": "SG",
+      "country": "PL",
       "server": "cinder.valleyivy.sbs",
       "port": 443,
       "secret": "eeb682303bbbaf9f694c76300ce2b0f0b963696e6465722e76616c6c65796976792e736273",
@@ -93,7 +75,7 @@
       "status": "online"
     },
     {
-      "country": "SG",
+      "country": "PL",
       "server": "clovermug.com",
       "port": 8443,
       "secret": "ee373d7b1c5e0553b19893208824cf4c1970696e652e636f7276656c6c616e652e636f6d",
@@ -102,7 +84,7 @@
       "status": "online"
     },
     {
-      "country": "SG",
+      "country": "PL",
       "server": "crust.lanternloaf.com",
       "port": 8443,
       "secret": "ee972cb64dcda25bd4833de2bfa36a547e6865617468706174682e646f726e61766f6c742e636f6d",
@@ -111,7 +93,7 @@
       "status": "online"
     },
     {
-      "country": "SG",
+      "country": "PL",
       "server": "grovehollow.velvetwindow.cc",
       "port": 443,
       "secret": "ee8e1c710afb4e07e6d6baed0c8c2881a167726f7665686f6c6c6f772e76656c76657477696e646f772e6363",
@@ -120,7 +102,7 @@
       "status": "online"
     },
     {
-      "country": "SG",
+      "country": "PL",
       "server": "hearth.brambleoven.com",
       "port": 8443,
       "secret": "ee07419c6de035eb76a6e74d8330a2526f70696e6572696467652e7061706572746561706f742e636f6d",
@@ -129,7 +111,7 @@
       "status": "online"
     },
     {
-      "country": "SG",
+      "country": "PL",
       "server": "lilypepper.kelpmoor.xyz",
       "port": 443,
       "secret": "eebb638cfbbc7a197ba27c2c92d3526cf86c696c797065707065722e6b656c706d6f6f722e78797a",
@@ -138,7 +120,7 @@
       "status": "online"
     },
     {
-      "country": "SG",
+      "country": "PL",
       "server": "oak.jlpokcu-6e3-cmc.ink",
       "port": 8443,
       "secret": "ee153287e1a9edcc07a2448bc5734c6d4f6f616b2e6a6c706f6b63752d3665332d636d632e696e6b",
@@ -147,11 +129,20 @@
       "status": "online"
     },
     {
-      "country": "SG",
+      "country": "PL",
       "server": "orchardloaf.com",
       "port": 8443,
       "secret": "eeef6e48378a023fdc5e8527c1acbf49cc6d69737472696467652e76616c656e6361726f6173742e636f6d",
       "link": "tg://proxy?server=orchardloaf.com&port=8443&secret=eeef6e48378a023fdc5e8527c1acbf49cc6d69737472696467652e76616c656e6361726f6173742e636f6d",
+      "source": "sponsor",
+      "status": "online"
+    },
+    {
+      "country": "PT",
+      "server": "kvas.kemerovo.online",
+      "port": 8443,
+      "secret": "ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
+      "link": "tg://proxy?server=kvas.kemerovo.online&port=8443&secret=ee888877776666555544443333222211117474322e6d79726b612e6469676974616c",
       "source": "sponsor",
       "status": "online"
     }
